@@ -1,10 +1,11 @@
-# SQL Presentation
+# SQL for Business Analytics
 
-Course presentation covering SQL fundamentals and analytical query techniques for business analytics.
+SQL coursework and independent work covering database fundamentals, joins, aggregations, KPI calculations, and analytical query techniques for business analytics.
 
 ## Contents
 
-- [`presentation/SQL-Presentation.pdf`](presentation/SQL-Presentation.pdf) — slide deck
+- [`presentation/SQL-Independent-Work.pdf`](presentation/SQL-Independent-Work.pdf) — SQL Independent Work (Team G1): data dictionary, query analysis, and business analytics deliverables
+- [`presentation/SQL-Presentation.pdf`](presentation/SQL-Presentation.pdf) — slide deck on SQL fundamentals
 
 ## Author
 
